@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 import path from 'path'
 
 export default defineConfig({
-  base: '/isaras-website/', // Replace with your repo name
+  base: '/2025-FED-ShriramElangovan/',
   plugins: [react()],
   resolve: {
     alias: {

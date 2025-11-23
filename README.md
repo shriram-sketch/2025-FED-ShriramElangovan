@@ -2,9 +2,9 @@
 
 Converted the original HTML site to React + TypeScript. Took me a couple days to get everything working properly.
 
-## Live Demo
+## 🚀 Live Demo
 
-https://your-username.github.io/isaras-website (update this with your actual URL)
+**GitHub Pages**: https://isaras-hr.github.io/2025-FED-ShriramElangovan/
 
 ## Quick Start
 
