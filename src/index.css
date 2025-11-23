@@ -1,0 +1,55 @@
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+[id] {
+  scroll-margin-top: calc(var(--header-offset, 0px) + 20px);
+}
+
+.cta-gradient,
+[data-ns-animate],
+.fixed,
+.sticky,
+.header-one {
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+html, body {
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.cta-gradient,
+.header-one,
+.fixed,
+.sticky {
+  will-change: transform, opacity;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+@keyframes rotate-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-rotate-slow {
+  animation: rotate-slow 60s linear infinite;
+  transform-origin: center center;
+}
+
