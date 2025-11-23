@@ -1,6 +1,7 @@
 import Header from '../components/Header'
 import Footer from '../components/Footer'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
+import { getAssetUrl } from '../utils/getAssetUrl'
 
 const AboutUsPage = () => {
   const titleRef = useScrollAnimation({ delay: 0.2 })
@@ -49,20 +50,20 @@ const AboutUsPage = () => {
                   ref={img1Ref}
                   className="rounded-2xl overflow-hidden max-w-2xl"
                 >
-                  <img src="/images/about-page-01/vision-1.png" alt="" />
+                  <img src={getAssetUrl('images/about-page-01/vision-1.png')} alt="" />
                 </figure>
                 <figure
                   ref={img2Ref}
                   className="rounded-2xl overflow-hidden max-w-2xl"
                 >
-                  <img src="/images/about-page-01/vision-2.png" alt="" />
+                  <img src={getAssetUrl('images/about-page-01/vision-2.png')} alt="" />
                 </figure>
               </div>
               <figure
                 ref={img3Ref}
                 className="col-span-12 md:col-span-6 rounded-2xl overflow-hidden max-w-2xl"
               >
-                <img src="/images/about-page-01/vision-3.png" alt="" />
+                <img src={getAssetUrl('images/about-page-01/vision-3.png')} alt="" />
               </figure>
             </article>
           </div>
@@ -88,7 +89,7 @@ const AboutUsPage = () => {
               <div className="flex-1 lg:max-w-full sm:max-w-lg sm:mx-auto">
                 <div className="flex items-center justify-center">
                   <figure className="lg:inline-block">
-                    <img src="/img-isaras/ask-saras.png" alt="" className="w-fit object-cover" />
+                    <img src={getAssetUrl('img-isaras/ask-saras.png')} alt="" className="w-fit object-cover" />
                   </figure>
                 </div>
               </div>

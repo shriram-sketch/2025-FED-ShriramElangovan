@@ -1,6 +1,7 @@
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 import { PricingPlan } from '../types'
 import PricingCard from './PricingCard'
+import { getAssetUrl } from '../utils/getAssetUrl'
 
 const PLANS: Omit<PricingPlan, 'ref'>[] = [
     {
@@ -77,7 +78,7 @@ const PricingSection = () => {
   return (
     <section
       id="pricing"
-      className="py-14 md:py-16 lg:py-20 px-4"
+      className="pt-14 md:pt-16 lg:pt-[88px] xl:pt-[100px] pb-14 md:pb-16 lg:pb-[88px] xl:pb-[100px] max-2xl:px-4"
     >
       <div className="relative overflow-hidden max-w-7xl bg-black rounded-2xl md:rounded-3xl mx-auto py-16 md:py-20 px-5 md:px-10 flex flex-col gap-16">
         <figure
@@ -88,7 +89,7 @@ const PricingSection = () => {
           data-offset="200"
           className="select-none pointer-events-none absolute hidden md:block md:-top-[600px] lg:-top-[500px] left-1/2 -translate-x-1/2 rotate-[28deg] max-w-7xl w-full h-full"
         >
-          <img src="/images/gradient/gradient-14.png" alt="" className="w-full h-full object-cover" />
+          <img src={getAssetUrl('images/gradient/gradient-14.png')} alt="" className="w-full h-full object-cover" />
         </figure>
         <div className="flex relative flex-col items-center text-center">
           <span ref={badgeRef} className="badge badge-blur text-ns-green mb-5">

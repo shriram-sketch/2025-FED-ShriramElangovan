@@ -17,6 +17,9 @@ gsap.registerPlugin(ScrollTrigger)
 
 const HomePage = () => {
   useEffect(() => {
+    // set body classes to match HTML
+    document.body.className = 'bg-background-2 shadow-7'
+    
     // calculate header height for scroll offset
     const updateHeaderOffset = () => {
       const header = document.querySelector('.header-one')
@@ -31,6 +34,7 @@ const HomePage = () => {
 
     return () => {
       window.removeEventListener('resize', updateHeaderOffset)
+      document.body.className = ''
     }
   }, [])
 

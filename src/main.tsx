@@ -10,7 +10,7 @@ if (!rootElement) throw new Error('Root element not found')
 
 ReactDOM.createRoot(rootElement).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/2025-FED-ShriramElangovan">
       <App />
     </BrowserRouter>
   </React.StrictMode>

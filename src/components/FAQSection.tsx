@@ -2,6 +2,7 @@ import { useState, useRef, useEffect } from 'react'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 import { gsap } from 'gsap'
 import { FAQItem } from '../types'
+import { getAssetUrl } from '../utils/getAssetUrl'
 
 const FAQSection = () => {
   const [activeIndex, setActiveIndex] = useState<number | null>(null)
@@ -76,13 +77,13 @@ const FAQSection = () => {
   return (
     <section
       id="faq"
-      className="relative py-14 md:py-16 lg:py-0 overflow-hidden"
+      className="relative pb-14 pt-14 md:pb-16 md:pt-16 lg:pb-[0px] lg:pt-[0px] xl:pb-[0px] xl:pt-[0px] overflow-hidden"
     >
       <figure
         ref={sectionRef}
         className="cta-gradient absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl sm:max-w-4xl md:max-w-5xl lg:max-w-6xl -translate-y-1/3 md:-translate-y-3/5 lg:-translate-y-4/5 rotate-[10deg] z-0 select-none pointer-events-none overflow-hidden"
       >
-        <img src="/images/gradient/gradient-40.png" alt="" className="w-full h-auto max-w-full" />
+        <img src={getAssetUrl('images/gradient/gradient-40.png')} alt="" className="w-full h-auto max-w-full" />
       </figure>
       <div className="main-container">
         <div className="text-center space-y-3 mb-14 md:mb-16">
@@ -109,7 +110,7 @@ const FAQSection = () => {
                 className="accordion-item group bg-white dark:bg-background-5 border border-stroke-4 dark:border-stroke-8 rounded-lg px-6 overflow-hidden relative z-10"
               >
                 <div className="-z-10 absolute -top-[150%] sm:-top-[220%] md:-top-[300%] lg:-top-[190%] xl:-top-[290%] -right-[10%] sm:-right-1/2 w-[708px] h-[708px] pointer-events-none group-hover:opacity-100 transition-opacity duration-300 opacity-0 select-none">
-                  <img src="/images/gradient/gradient-23.png" alt="" />
+                  <img src={getAssetUrl('images/gradient/gradient-23.png')} alt="" />
                 </div>
                 <button
                   onClick={() => toggleAccordion(index)}

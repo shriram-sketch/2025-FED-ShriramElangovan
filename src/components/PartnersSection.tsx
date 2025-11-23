@@ -1,4 +1,5 @@
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
+import { getAssetUrl } from '../utils/getAssetUrl'
 
 const PartnersSection = () => {
   const sectionRef = useScrollAnimation({ delay: 0.7, offset: 120 })
@@ -7,9 +8,9 @@ const PartnersSection = () => {
   const logosRef = useScrollAnimation({ delay: 0.2 })
 
   const partners = [
-    { name: 'SISFS', logo: '/img-isaras/sisfs-logo.png', alt: 'SISFS logo' },
-    { name: 'IIML EIC', logo: '/img-isaras/IIML-EIC-logo.png', alt: 'IIML EIC logo' },
-    { name: 'AWS', logo: '/img-isaras/aws-logo.png', alt: 'AWS logo' },
+    { name: 'SISFS', logo: 'img-isaras/sisfs-logo.png', alt: 'SISFS logo' },
+    { name: 'IIML EIC', logo: 'img-isaras/IIML-EIC-logo.png', alt: 'IIML EIC logo' },
+    { name: 'AWS', logo: 'img-isaras/aws-logo.png', alt: 'AWS logo' },
   ]
 
   return (
@@ -18,7 +19,7 @@ const PartnersSection = () => {
         ref={sectionRef}
         className="absolute select-none pointer-events-none bottom-[-206px] sm:-bottom-[150px] max-md:w-[400px] max-md:h-[500px] left-[-17%] sm:left-[40%] -translate-x-1/2 md:-bottom-[-20%] w-full h-full -rotate-[96deg] sm:-rotate-[30deg] -z-10"
       >
-        <img src="/images/gradient/gradient-16.png" alt="" className="w-[115%] h-[224%]" />
+        <img src={getAssetUrl('images/gradient/gradient-16.png')} alt="" className="w-[115%] h-[224%]" />
       </div>
       <div className="text-center relative z-10 w-fit mx-auto">
         <h2 ref={titleRef} className="mb-3">
@@ -36,7 +37,7 @@ const PartnersSection = () => {
         >
           {partners.map((partner, index) => (
             <figure key={index} role="listitem" className={index === 0 ? 'lg:min-w-36 lg:ml-8' : 'lg:min-w-36'}>
-              <img src={partner.logo} alt="" className="lg:w-auto inline-block dark:hidden" />
+              <img src={getAssetUrl(partner.logo)} alt="" className="lg:w-auto inline-block dark:hidden" />
             </figure>
           ))}
         </div>

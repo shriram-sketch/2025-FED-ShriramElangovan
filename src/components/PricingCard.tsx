@@ -1,5 +1,6 @@
 import { forwardRef } from 'react'
 import { PricingPlan } from '../types'
+import { getAssetUrl } from '../utils/getAssetUrl'
 
 interface Props {
   plan: PricingPlan
@@ -23,13 +24,13 @@ const PricingCard = forwardRef<HTMLDivElement, Props>(({ plan }, ref) => {
       ref={ref}
       className={
         plan.featured
-          ? 'p-2 rounded-2xl bg-[url("/images/home-page-32/price-bg.png")] bg-no-repeat bg-center bg-cover max-w-sm w-full mx-auto'
+          ? `p-2 rounded-2xl bg-[url("${getAssetUrl('images/home-page-32/price-bg.png')}")] bg-no-repeat bg-center bg-cover max-w-sm w-full mx-auto`
           : 'bg-background-3 dark:bg-background-7 p-8 rounded-2xl max-w-sm w-full mx-auto'
       }
       style={
         plan.featured
           ? {
-              backgroundImage: "url('/images/gradient/gradient-11.png') !important",
+              backgroundImage: `url('${getAssetUrl('images/gradient/gradient-11.png')}') !important`,
               backgroundSize: 'auto !important',
             }
           : {}

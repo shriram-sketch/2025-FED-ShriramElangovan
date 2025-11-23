@@ -1,5 +1,6 @@
 import { useState, useRef } from 'react'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
+import { getAssetUrl } from '../utils/getAssetUrl'
 
 const ContactSection = () => {
   const [email, setEmail] = useState('')
@@ -18,10 +19,10 @@ const ContactSection = () => {
   }
 
   return (
-    <section id="contact" className="py-12 md:py-20 lg:py-24 dark:bg-background-6 bg-white" aria-label="Use Case Overview">
+    <section id="contact" className="py-[50px] md:py-20 lg:py-28 dark:bg-background-6 bg-white" aria-label="Use Case Overview">
       <div className="main-container">
         <div className="flex items-center flex-col lg:flex-row justify-between">
-          <div className="xl:max-w-2xl lg:max-w-md w-full space-y-5 text-center lg:text-left">
+          <div className="xl:max-w-[650px] lg:max-w-[476px] max-[400px]:max-w-[300px] w-full space-y-5 text-center lg:text-left">
             <span ref={badgeRef} className="badge badge-green hidden">
               Contact
             </span>
@@ -51,13 +52,13 @@ const ContactSection = () => {
               <ul className="flex flex-col md:flex-row items-center justify-center gap-y-4 sm:gap-x-6 sm:gap-y-0 lg:justify-start">
                 <li ref={phoneRef} className="flex items-center justify-center gap-2">
                   <figure className="size-10 overflow-hidden mx-auto">
-                    <img src="/img-isaras/phone.svg" alt="" className="size-full object-cover" />
+                    <img src={getAssetUrl('img-isaras/phone.svg')} alt="" className="size-full object-cover" />
                   </figure>
                   <p className="text-heading-5 text-black md:text-heading-6">+91 78455 50250</p>
                 </li>
                 <li ref={emailRef} className="flex items-center justify-center gap-2">
                   <figure className="size-10 overflow-hidden mx-auto">
-                    <img src="/img-isaras/mail.svg" alt="" className="size-full object-cover" />
+                    <img src={getAssetUrl('img-isaras/mail.svg')} alt="" className="size-full object-cover" />
                   </figure>
                   <a href="mailto:contact@isaras.ai">
                     <p className="text-heading-5 text-black md:text-heading-6">contact@isaras.ai</p>
@@ -66,7 +67,7 @@ const ContactSection = () => {
               </ul>
             </div>
           </div>
-          <div className="lg:basis-96 space-y-6 md:ml-0 xl:ml-24 pt-10 lg:pt-16 w-full sm:w-4/5 md:w-3/5">
+          <div className="lg:basis-[466px] space-y-6 md:ml-0 xl:ml-[100px] pt-[40px] lg:pt-[67px] w-full sm:w-[80%] md:w-[60%]">
             <form
               ref={formRef}
               onSubmit={handleSubmit}

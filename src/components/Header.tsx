@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
+import { getAssetUrl } from '../utils/getAssetUrl'
 
 interface Props {
   className?: string
@@ -56,12 +57,12 @@ const Header = ({ className = '' }: Props) => {
         <div>
           <Link to="/">
             <span className="sr-only">Home</span>
-            <figure className="lg:max-w-48 lg:block hidden">
-              <img src="/img-isaras/t-2.svg" alt="" className="dark:invert" />
+            <figure className="lg:max-w-[198px] lg:block hidden">
+              <img src={getAssetUrl('img-isaras/t-2.svg')} alt="" className="dark:invert" />
             </figure>
-            <figure className="max-w-11 lg:hidden block">
-              <img src="/img-isaras/isaras-bm.svg" alt="" className="w-full dark:hidden block" />
-              <img src="/images/shared/logo-dark.svg" alt="" className="w-full dark:block hidden" />
+            <figure className="max-w-[44px] lg:hidden block">
+              <img src={getAssetUrl('img-isaras/isaras-bm.svg')} alt="" className="w-full dark:hidden block" />
+              <img src={getAssetUrl('images/shared/logo-dark.svg')} alt="" className="w-full dark:block hidden" />
             </figure>
           </Link>
         </div>
@@ -107,7 +108,7 @@ const Header = ({ className = '' }: Props) => {
         <div className="xl:hidden block">
           <button
             onClick={() => setIsSidebarOpen(true)}
-            className="nav-hamburger flex flex-col gap-1 size-12 bg-background-4 dark:bg-background-6 rounded-full items-center justify-center cursor-pointer"
+            className="nav-hamburger flex flex-col gap-[5px] size-12 bg-background-4 dark:bg-background-6 rounded-full items-center justify-center cursor-pointer"
           >
             <span className="sr-only">Menu</span>
             <span className="block w-6 h-0.5 bg-stroke-9 dark:bg-stroke-1"></span>
@@ -124,8 +125,8 @@ const Header = ({ className = '' }: Props) => {
           <div className="flex items-center justify-between">
             <Link to="/" onClick={() => setIsSidebarOpen(false)}>
               <span className="sr-only">Home</span>
-              <figure className="max-w-11">
-                <img src="/img-isaras/isaras-bm.svg" alt="" className="w-full dark:hidden block" />
+              <figure className="max-w-[44px]">
+                <img src={getAssetUrl('img-isaras/isaras-bm.svg')} alt="" className="w-full dark:hidden block" />
               </figure>
             </Link>
             <button

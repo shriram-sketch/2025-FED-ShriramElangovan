@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
+import { getAssetUrl } from '../utils/getAssetUrl'
 
 const Footer = () => {
   const rightGradientRef = useScrollAnimation({
@@ -29,7 +30,7 @@ const Footer = () => {
       >
         <img
           className="size-full object-cover object-top"
-          src="/images/gradient/gradient-31.png"
+          src={getAssetUrl('images/gradient/gradient-31.png')}
           alt=""
         />
       </figure>
@@ -39,7 +40,7 @@ const Footer = () => {
       >
         <img
           className="size-full object-bottom"
-          src="/images/gradient/gradient-2.png"
+          src={getAssetUrl('images/gradient/gradient-2.png')}
           alt=""
         />
       </figure>
@@ -48,7 +49,7 @@ const Footer = () => {
           <div className="col-span-12 xl:col-span-6">
             <div ref={footerInfoRef} className="max-w-lg">
               <figure>
-                <img src="/img-isaras/t-2-white.svg" alt="" />
+                <img src={getAssetUrl('img-isaras/t-2-white.svg')} alt="" />
               </figure>
               <p className="text-accent/60 font-normal text-tagline-1 mt-4 mb-2">
                 Your AI Mentor for UPSC Success.
@@ -59,22 +60,22 @@ const Footer = () => {
               <div className="flex items-center gap-3">
                 <a href="https://www.facebook.com/people/I-Saras/61554945903034/" target="_blank" rel="noopener noreferrer" className="footer-social-link">
                   <span className="sr-only">Facebook</span>
-                  <img className="size-6" src="/images/icons/facebook.svg" alt="Facebook" />
+                  <img className="size-6" src={getAssetUrl('images/icons/facebook.svg')} alt="Facebook" />
                 </a>
                 <div className="h-6 w-px bg-stroke-1/20"></div>
                 <a href="https://www.instagram.com/i_saras_ai/" target="_blank" rel="noopener noreferrer" className="footer-social-link">
                   <span className="sr-only">Instagram</span>
-                  <img className="size-6" src="/images/icons/instagram.svg" alt="Instagram" />
+                  <img className="size-6" src={getAssetUrl('images/icons/instagram.svg')} alt="Instagram" />
                 </a>
                 <div className="h-6 w-px bg-stroke-1/20"></div>
                 <a href="https://x.com/I_Saras_AI" target="_blank" rel="noopener noreferrer" className="footer-social-link">
                   <span className="sr-only">X</span>
-                  <img className="" src="/img-isaras/x.svg" alt="X" />
+                  <img className="" src={getAssetUrl('img-isaras/x.svg')} alt="X" />
                 </a>
                 <div className="h-6 w-px bg-stroke-1/20"></div>
                 <a href="https://www.linkedin.com/company/89921620/admin/feed/posts/" target="_blank" rel="noopener noreferrer" className="footer-social-link">
                   <span className="sr-only">LinkedIn</span>
-                  <img className="size-6" src="/images/icons/linkedin.svg" alt="LinkedIn" />
+                  <img className="size-6" src={getAssetUrl('images/icons/linkedin.svg')} alt="LinkedIn" />
                 </a>
               </div>
             </div>

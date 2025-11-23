@@ -1,4 +1,5 @@
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
+import { getAssetUrl } from '../utils/getAssetUrl'
 
 const Hero = () => {
   const badgeRef = useScrollAnimation<HTMLSpanElement>({ delay: 0.1 })
@@ -26,10 +27,10 @@ const Hero = () => {
       className="relative bg-white dark:bg-background-8 z-0 sm:pb-0 pb-14 lg:-mb-12 md:-mb-10 overflow-hidden"
     >
       <figure
-        className="absolute w-[700px] h-[700px] sm:w-[900px] sm:h-[900px] lg:w-[1100px] lg:h-[1100px] rotate-[-597deg] top-60 left-1/2 -translate-x-1/2 select-none pointer-events-none z-1"
+        className="absolute size-[700px] sm:size-[900px] lg:size-[1100px] rotate-[-597deg] top-[250px] left-1/2 -translate-x-1/2 select-none pointer-events-none z-1"
       >
         <img
-          src="/images/gradient/gradient-37.png"
+          src={getAssetUrl('images/gradient/gradient-37.png')}
           alt=""
           className="size-full object-cover animate-rotate-slow"
         />
@@ -44,11 +45,11 @@ const Hero = () => {
         loop
         playsInline
       >
-        <source src="/video/tube-4.mp4" type="video/mp4" />
+        <source src={getAssetUrl('video/tube-4.mp4')} type="video/mp4" />
         Your browser does not support the video tag.
       </video>
 
-      <div className="relative sm:pt-56 pt-40 pb-32 sm:pb-16 z-10">
+      <div className="relative sm:pt-[230px] pt-[160px] pb-[140px] max-[641px]:pb-16 max-[426px]:pb-10 z-10">
         <div className="main-container text-center relative z-30">
           <span
             ref={badgeRef}
@@ -97,12 +98,12 @@ const Hero = () => {
             ref={imageRef}
             className="relative max-w-5xl mx-auto rounded-2xl sm:rounded-3xl overflow-hidden p-2 sm:p-3 bg-background-3 dark:bg-background-7 sm:max-w-md sm:mx-auto"
             style={{
-              backgroundImage: "url('/images/gradient/gradient-44.png') !important",
+              backgroundImage: `url('${getAssetUrl('images/gradient/gradient-44.png')}') !important`,
               backgroundSize: 'auto !important',
             }}
           >
             <img
-              src="/img-isaras/dashboard-ai-isaras.png"
+              src={getAssetUrl('img-isaras/dashboard-ai-isaras.png')}
               alt=""
               className="w-full h-full object-cover rounded-xl sm:rounded-2xl"
             />

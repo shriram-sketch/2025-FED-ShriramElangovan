@@ -1,6 +1,7 @@
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 import { Step } from '../types'
 import StepCard from './StepCard'
+import { getAssetUrl } from '../utils/getAssetUrl'
 
 const STEPS: Step[] = [
   {
@@ -8,8 +9,8 @@ const STEPS: Step[] = [
     subtitle: 'Start your journey with a click.',
     description:
       'Sign in to your Saras dashboard and unlock access to India\'s first AI-powered UPSC preparation ecosystem - built to simplify your learning path.',
-    image: '/img-isaras/step-1.png',
-    gradient: '/images/gradient/gradient-32.png',
+    image: 'img-isaras/step-1.png',
+    gradient: 'images/gradient/gradient-32.png',
     gradientClass: 'top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px]',
   },
   {
@@ -17,8 +18,8 @@ const STEPS: Step[] = [
     subtitle: 'Learn what matters the most.',
     description:
       'Select your UPSC stage and subjects to get personalized study material, curated question sets, and AI-recommended topics aligned to your syllabus.',
-    image: '/img-isaras/step-2.png',
-    gradient: '/images/gradient/gradient-33.png',
+    image: 'img-isaras/step-2.png',
+    gradient: 'images/gradient/gradient-33.png',
     gradientClass: 'top-[-127%] md:-top-[130%] left-[-103%] md:-left-[79%] size-[800px] md:size-[1000px] -z-10 rotate-[255deg] opacity-50',
   },
   {
@@ -26,8 +27,8 @@ const STEPS: Step[] = [
     subtitle: 'Get instant answers & guidance.',
     description:
       'Ask any UPSC-related question - from static topics to current affairs. Your AI Mentor provides detailed explanations, insights, and follow-up resources in seconds.',
-    image: '/img-isaras/step-3.png',
-    gradient: '/images/gradient/gradient-34.png',
+    image: 'img-isaras/step-3.png',
+    gradient: 'images/gradient/gradient-34.png',
     gradientClass: 'top-[-127%] md:-top-[130%] left-[-107%] md:-left-[88%] size-[800px] md:size-[1000px] -z-10 rotate-[240deg] opacity-50',
   },
   {
@@ -35,8 +36,8 @@ const STEPS: Step[] = [
     subtitle: 'Reinforce. Review. Repeat.',
     description:
       'Test your understanding with adaptive MYQ and PYQ. Get real-time feedback, track your improvement, and stay exam-ready - anytime, anywhere.',
-    image: '/img-isaras/step-4.png',
-    gradient: '/images/gradient/gradient-9.png',
+    image: 'img-isaras/step-4.png',
+    gradient: 'images/gradient/gradient-9.png',
     gradientClass: 'top-[-143%] md:-top-[117%] left-[-72%] md:-left-[37%] size-[1000px] -z-10 rotate-[245deg] opacity-50',
   },
 ]
@@ -47,13 +48,13 @@ const HowItWorksSection = () => {
   const descRef = useScrollAnimation({ delay: 0.3 })
 
   return (
-    <section id="hiw" className="py-12 md:py-20 lg:py-24 relative">
+    <section id="hiw" className="py-[50px] md:py-[80px] lg:py-[100px] relative" aria-label="Hero section">
       <figure
         ref={sectionRef}
         className="cta-gradient absolute top-0 md:top-1/3 left-1/2 -translate-x-1/2 max-w-[90vw] md:max-w-4xl lg:max-w-5xl -translate-y-1/2 md:-translate-y-3/5 rotate-[255deg] -z-10 select-none pointer-events-none overflow-hidden"
       >
         <img
-          src="/images/gradient/gradient-23.png"
+          src={getAssetUrl('images/gradient/gradient-23.png')}
           alt=""
           className="w-full h-auto max-w-none opacity-50"
         />

@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
+import { getAssetUrl } from '../utils/getAssetUrl'
 import { gsap } from 'gsap'
 
 const EcosystemSection = () => {
@@ -48,22 +49,22 @@ const EcosystemSection = () => {
           'Have a doubt? Ask Saras right away! From intricate polity concepts to challenging economy topics - get accurate, easy-to-grasp explanations powered by AI, fine-tuned for UPSC aspirants',
         features: [
           {
-            icon: '/img-isaras/ic-1.png',
+            icon: 'img-isaras/ic-1.png',
             title: 'Instant Doubt Resolution',
             desc: 'Get answers in seconds, not hours.',
           },
           {
-            icon: '/img-isaras/ic-2.png',
+            icon: 'img-isaras/ic-2.png',
             title: 'Context-Aware Guidance',
             desc: 'Understand not just the "what," but also the "why."',
           },
           {
-            icon: '/img-isaras/ic-3.png',
+            icon: 'img-isaras/ic-3.png',
             title: 'Topic-based Clarity',
             desc: 'Deep insights and explanations tailored to UPSC standards.',
           },
         ],
-        image: '/img-isaras/ask-saras.png',
+        image: 'img-isaras/ask-saras.png',
       },
     },
     {
@@ -79,27 +80,27 @@ const EcosystemSection = () => {
           'Master every subject with intelligently structured Previous Year Questions (PYQs) tailored for UPSC preparation. Saras analyzes trends, identifies key topics, and helps you focus where it truly matters.',
         features: [
           {
-            icon: '/img-isaras/ic-4.png',
+            icon: 'img-isaras/ic-4.png',
             title: 'Smart Question Categorization',
             desc: 'Questions organized by year, subject, and difficulty level.',
           },
           {
-            icon: '/img-isaras/ic-5.png',
+            icon: 'img-isaras/ic-5.png',
             title: 'AI Insights & Explanations',
             desc: 'Get detailed, UPSC-aligned reasoning for every answer.',
           },
           {
-            icon: '/img-isaras/ic-6.png',
+            icon: 'img-isaras/ic-6.png',
             title: 'Adaptive Practice Mode',
             desc: 'Practice based on your strengths, weaknesses, and progress.',
           },
           {
-            icon: '/img-isaras/ic-7.png',
+            icon: 'img-isaras/ic-7.png',
             title: 'Trend-based Analysis',
             desc: 'Spot recurring topics and evolving patterns across years.',
           },
         ],
-        image: '/img-isaras/pyqs.png',
+        image: 'img-isaras/pyqs.png',
       },
     },
     {
@@ -115,22 +116,22 @@ const EcosystemSection = () => {
           'Stay updated with AI-curated current affairs tailored for UPSC. From government policies to global developments - Saras summarizes, analyzes, and connects every event to the syllabus you\'re preparing for.',
         features: [
           {
-            icon: '/img-isaras/ic-8.png',
+            icon: 'img-isaras/ic-8.png',
             title: 'Daily Curated Headlines',
             desc: 'Focused, exam-relevant updates.',
           },
           {
-            icon: '/img-isaras/ic-9.png',
+            icon: 'img-isaras/ic-9.png',
             title: 'Syllabus-linked Insights',
             desc: 'Understand where each topic fits.',
           },
           {
-            icon: '/img-isaras/ic-10.png',
+            icon: 'img-isaras/ic-10.png',
             title: 'AI-powered Analysis',
             desc: 'Get clarity on causes, impacts, and implications.',
           },
         ],
-        image: '/img-isaras/current-affairs.png',
+        image: 'img-isaras/current-affairs.png',
       },
     },
   ]
@@ -143,7 +144,7 @@ const EcosystemSection = () => {
       <figure
         className="absolute w-[700px] h-[700px] sm:w-[900px] sm:h-[900px] lg:w-[1100px] lg:h-[1100px] rotate-[-597deg] top-[520px] left-1/2 -translate-x-1/2 select-none pointer-events-none"
       >
-        <img src="/images/gradient/gradient-3.png" alt="" className="size-full object-cover" />
+        <img src={getAssetUrl('images/gradient/gradient-3.png')} alt="" className="size-full object-cover" />
       </figure>
       <div className="main-container">
         <div className="text-center">
@@ -210,7 +211,7 @@ const EcosystemSection = () => {
                     <li key={fIndex} className="flex items-center gap-4 list-none py-2">
                       <span>
                         <figure className="size-10 overflow-hidden mx-auto">
-                          <img src={feature.icon} alt="" className="size-full object-cover" />
+                          <img src={getAssetUrl(feature.icon)} alt="" className="size-full object-cover" />
                         </figure>
                       </span>
                       <div>
@@ -228,7 +229,7 @@ const EcosystemSection = () => {
               <div className="flex-1 lg:max-w-full sm:max-w-lg sm:mx-auto">
                 <div className="flex items-center justify-center">
                   <figure className={index === 0 ? 'lg:inline-block' : 'tab-item-image'}>
-                    <img src={tab.content.image} alt={tab.title} className="w-fit object-cover" />
+                    <img src={getAssetUrl(tab.content.image)} alt={tab.title} className="w-fit object-cover" />
                   </figure>
                 </div>
               </div>

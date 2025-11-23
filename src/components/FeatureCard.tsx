@@ -1,5 +1,6 @@
 import { forwardRef } from 'react'
 import { Feature } from '../types'
+import { getAssetUrl } from '../utils/getAssetUrl'
 
 interface Props {
   feature: Feature
@@ -18,7 +19,7 @@ const FeatureCard = forwardRef<HTMLDivElement, Props>(({ feature, index }, ref) 
       </div>
       <figure className="w-full">
         <img
-          src={feature.image}
+          src={getAssetUrl(feature.image)}
           alt=""
           className={`w-full object-cover rounded-2xl block dark:hidden ${
             index === 1 ? 'overflow-hidden' : ''
